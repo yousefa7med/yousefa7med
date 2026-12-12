@@ -23,7 +23,7 @@
 <!-- ========================= 2. ABOUT ME ========================= -->
 ## 👋 About Me
  
-I'm a Flutter developer with **2+ years** of experience and **4+ apps** built. What sets my work apart is where it starts: with a question, not a screen. *Who is this for, what hurts them today, and what is the smallest thing that fixes it?*
+a Flutter developer with **2+ years** of experience and **4+ apps** built. What sets my work apart is where it starts: with a question, not a screen. *Who is this for, what hurts them today, and what is the smallest thing that fixes it?*
  
 I carry that answer through requirements, scope, UI/UX in Figma, and clean, maintainable Flutter code. Outside of engineering, I work in **Customer Experience at Egypt Data Builders**, where I design member journeys and help shape a community's strategy and identity. That work is what keeps my product thinking grounded in real people.
  
@@ -33,19 +33,22 @@ I carry that answer through requirements, scope, UI/UX in Figma, and clean, main
  
 <!-- ========================= 3. FEATURED PROJECTS ========================= -->
 ## 🚀 Featured Projects
- 
+
 Each project is told as **problem → solution → how it's built**, the same way I approach the work.
- 
+
+<!-- ==================== FLAGSHIP PROJECT: KIRA ==================== -->
 <table>
   <tr>
-    <td colspan="3" align="center">
+    <td align="center">
       <a href="https://github.com/yousefa7med/KIRA">
-        <img src="https://github.com/user-attachments/assets/91f05afa-7e58-4cee-b233-3aa9ad88e8f5" alt="KIRA" width="50%" />
+        <img src="https://github.com/user-attachments/assets/91f05afa-7e58-4cee-b233-3aa9ad88e8f5" alt="KIRA" width="85%" />
       </a>
       <h3>⭐ KIRA: AI Business Intelligence</h3>
-      <p><b>The problem:</b> business owners sit on sales and customer data but have no analyst and no time for complex BI tools.<br/>
-      <b>The solution:</b> upload an Excel or CSV file and get dashboards, KPIs, AI insights, and recommendations, plus an assistant to ask follow-up questions. Arabic-first, built for Egypt and the Gulf.<br/>
-      <b>My part:</b> product planning, requirements, UI/UX in Figma, Flutter, and API integration.</p>
+      <p>
+        <b>The problem:</b> Business owners sit on sales and customer data but have no analyst and no time for complex BI tools.<br/>
+        <b>The solution:</b> Upload an Excel or CSV file and get instant dashboards, KPIs, AI insights, and recommendations, plus an assistant to ask follow-up questions. Arabic-first, built for Egypt and the Gulf.<br/>
+        <b>My part:</b> Product planning, requirements, UI/UX in Figma, Flutter engineering, and API integration.
+      </p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
         <img src="https://img.shields.io/badge/Cubit-1E88E5?style=flat-square" alt="Cubit" />
@@ -56,60 +59,82 @@ Each project is told as **problem → solution → how it's built**, the same wa
       <a href="https://github.com/yousefa7med/KIRA"><img src="https://img.shields.io/badge/Read%20the%20case%20study%20%E2%86%92-0EA5E9?style=for-the-badge" alt="KIRA case study" /></a>
     </td>
   </tr>
+</table>
+
+<br/>
+
+<!-- ==================== OTHER PROJECTS (VERTICAL STACK) ==================== -->
+<table>
+  <!-- PROJECT 2: INVENTRA -->
   <tr>
-    <td width="33%" valign="top" align="center">
+    <td width="35%" align="center" valign="middle">
       <a href="https://github.com/yousefa7med/Inventra">
         <!-- TODO: replace with Inventra logo or screenshot (keep 600x340) -->
         <img src="https://placehold.co/600x340/0F172A/0EA5E9?text=Inventra" alt="Inventra" width="100%" />
       </a>
-      <h3>Inventra</h3>
-      <p><b>The problem:</b> small businesses need to track stock, sales, and cash, without depending on an internet connection.<br/>
-      <b>The solution:</b> an Arabic, offline-first inventory app covering products, sales, purchases, returns, expenses, and cash balances.</p>
+    </td>
+    <td width="65%" valign="top">
+      <h3>📦 Inventra <a href="https://github.com/yousefa7med/Inventra"><sub>(Repository →)</sub></a></h3>
+      <p>
+        <b>The problem:</b> Small businesses need to track stock, sales, and cash without depending on an internet connection.<br/>
+        <b>The solution:</b> An Arabic, offline-first inventory and POS app covering products, sales, purchases, returns, expenses, and cash balances.
+      </p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
         <img src="https://img.shields.io/badge/Cubit-1E88E5?style=flat-square" alt="Cubit" />
         <img src="https://img.shields.io/badge/ObjectBox-0EA5E9?style=flat-square" alt="ObjectBox" />
+        <img src="https://img.shields.io/badge/Offline--First-16A34A?style=flat-square" alt="Offline-First" />
       </p>
-      <a href="https://github.com/yousefa7med/Inventra">Repository →</a>
     </td>
-    <td width="33%" valign="top" align="center">
+  </tr>
+
+  <!-- PROJECT 3: GO METRO -->
+  <tr>
+    <td width="35%" align="center" valign="middle">
       <a href="https://github.com/yousefa7med/Go_Metro">
         <!-- TODO: replace with Go Metro logo or screenshot (keep 600x340) -->
         <img src="https://placehold.co/600x340/0F172A/0EA5E9?text=Go+Metro" alt="Go Metro" width="100%" />
       </a>
-      <h3>Go Metro</h3>
-      <p><b>The problem:</b> commuters need to find the nearest station and the best route across the Cairo Metro.<br/>
-      <b>The solution:</b> location-based station discovery, shortest-path routing with BFS, trip details, and saved favorite trips.</p>
+    </td>
+    <td width="65%" valign="top">
+      <h3>🚇 Go Metro <a href="https://github.com/yousefa7med/Go_Metro"><sub>(Repository →)</sub></a></h3>
+      <p>
+        <b>The problem:</b> Commuters need to find the nearest station and the best route across the Cairo Metro quickly.<br/>
+        <b>The solution:</b> Location-based station discovery, shortest-path routing using BFS algorithm, trip details, and saved favorite trips.
+      </p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
         <img src="https://img.shields.io/badge/BFS-Algorithm-8E24AA?style=flat-square" alt="BFS" />
         <img src="https://img.shields.io/badge/ObjectBox-0EA5E9?style=flat-square" alt="ObjectBox" />
         <img src="https://img.shields.io/badge/Geolocator-00897B?style=flat-square" alt="Geolocator" />
       </p>
-      <a href="https://github.com/yousefa7med/Go_Metro">Repository →</a>
     </td>
-    <td width="33%" valign="top" align="center">
-      <!-- TODO: add the Boslah repo link (it is not under your account) -->
+  </tr>
+
+  <!-- PROJECT 4: BOSLAH -->
+  <tr>
+    <td width="35%" align="center" valign="middle">
+      <!-- TODO: add the Boslah repo link -->
       <a href="#">
         <!-- TODO: replace with Boslah logo or screenshot (keep 600x340) -->
         <img src="https://placehold.co/600x340/0F172A/0EA5E9?text=Boslah" alt="Boslah" width="100%" />
       </a>
-      <h3>Boslah</h3>
-      <p><b>The problem:</b> travelers need nearby attractions, restaurants, and cafes, and recommendations that fit them, even when offline.<br/>
-      <b>The solution:</b> a tourism app with offline-first data and a Gemini-powered chatbot. Built with a team for the DEPI graduation project.</p>
+    </td>
+    <td width="65%" valign="top">
+      <h3>🧭 Boslah <sub>(DEPI Graduation Project)</sub></h3>
+      <p>
+        <b>The problem:</b> Travelers need nearby attractions, restaurants, and personalized recommendations even when offline.<br/>
+        <b>The solution:</b> A tourism discovery app with offline-first local caching and a Gemini-powered AI chatbot. Built with a team for the DEPI graduation project.
+      </p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
         <img src="https://img.shields.io/badge/GetX-8E24AA?style=flat-square" alt="GetX" />
         <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
         <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
       </p>
-      <a href="#">Repository →</a>
     </td>
   </tr>
 </table>
- 
----
- 
 <!-- ========================= 4. TECHNICAL SKILLS ========================= -->
 ## 🧰 Technical Skills
  
