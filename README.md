@@ -23,7 +23,7 @@
 <!-- ========================= 2. ABOUT ME ========================= -->
 ## 👋 About Me
  
-a Flutter developer with **2+ years** of experience and **4+ apps** built. What sets my work apart is where it starts: with a question, not a screen. *Who is this for, what hurts them today, and what is the smallest thing that fixes it?*
+Flutter developer with **2+ years** of experience and **4+ apps** built. What sets my work apart is where it starts: with a question, not a screen. *Who is this for, what hurts them today, and what is the smallest thing that fixes it?*
  
 I carry that answer through requirements, scope, UI/UX in Figma, and clean, maintainable Flutter code. Outside of engineering, I work in **Customer Experience at Egypt Data Builders**, where I design member journeys and help shape a community's strategy and identity. That work is what keeps my product thinking grounded in real people.
  
@@ -70,7 +70,7 @@ Each project is told as **problem → solution → how it's built**, the same wa
     <td width="35%" align="center" valign="middle">
       <a href="https://github.com/yousefa7med/Inventra">
         <!-- TODO: replace with Inventra logo or screenshot (keep 600x340) -->
-        <img src="https://placehold.co/600x340/0F172A/0EA5E9?text=Inventra" alt="Inventra" width="100%" />
+     <img width="1280" height="640" alt="Inventra banner" src="https://github.com/user-attachments/assets/74665245-ffe0-408b-b5b2-9883e37d4e89" />
       </a>
     </td>
     <td width="65%" valign="top">
