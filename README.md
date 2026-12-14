@@ -115,7 +115,7 @@ Each project is told as **problem → solution → how it's built**, the same wa
       <!-- TODO: add the Boslah repo link -->
       <a href="#">
         <!-- TODO: replace with Boslah logo or screenshot (keep 600x340) -->
-        <img src="https://placehold.co/600x340/0F172A/0EA5E9?text=Boslah" alt="Boslah" width="100%" />
+        <img width="1280" height="640" alt="BOSLAH Banner" src="https://github.com/user-attachments/assets/2f2adce9-f189-46ab-a70d-6f05cb1877b4" />
       </a>
     </td>
     <td width="65%" valign="top">
