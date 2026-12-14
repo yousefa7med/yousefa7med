@@ -92,9 +92,7 @@ Each project is told as **problem → solution → how it's built**, the same wa
   <tr>
     <td width="35%" align="center" valign="middle">
       <a href="https://github.com/yousefa7med/Go_Metro">
-        <!-- TODO: replace with Go Metro logo or screenshot (keep 600x340) -->
-        <img src="https://placehold.co/600x340/0F172A/0EA5E9?text=Go+Metro" alt="Go Metro" width="100%" />
-      </a>
+        <!-- TODO: replace with Go Metro logo or screenshot (keep 600x340) --><img width="1280" height="640" alt="Go Metro Banner" src="https://github.com/user-attachments/assets/ea6646d6-8290-492e-8abf-a786c2089a18" />      </a>
     </td>
     <td width="65%" valign="top">
       <h3>🚇 Go Metro <a href="https://github.com/yousefa7med/Go_Metro"><sub>(Repository →)</sub></a></h3>
