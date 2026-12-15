@@ -113,7 +113,7 @@ Each project is told as **problem → solution → how it's built**, the same wa
   <tr>
     <td width="35%" align="center" valign="middle">
       <!-- TODO: add the Boslah repo link -->
-      <a href="#">
+      <a href="https://github.com/yousefa7med/Boslah_app">
         <!-- TODO: replace with Boslah logo or screenshot (keep 600x340) -->
         <img width="1280" height="640" alt="BOSLAH Banner" src="https://github.com/user-attachments/assets/2f2adce9-f189-46ab-a70d-6f05cb1877b4" />
       </a>
